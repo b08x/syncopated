@@ -12,6 +12,9 @@ Source1:        vendor.tar.zst
 BuildRequires:  cargo-rpm-macros
 # aws-lc-sys (via rustls) builds C with cmake
 BuildRequires:  cmake
+# rkvm-input generates bindings against system libevdev at build time
+BuildRequires:  pkgconfig(libevdev) >= 1.9.0
+BuildRequires:  clang-devel
 BuildRequires:  systemd-rpm-macros
 
 # Bin-only crate: do not install sources into the cargo registry
