@@ -1,5 +1,5 @@
 Name:           fish-nvm
-Version:        2.2.17
+Version:        3.1.0
 Release:        1%{?dist}
 Summary:        The Node.js version manager for fish
 BuildArch:      noarch
@@ -50,5 +50,8 @@ done
 %{_datadir}/fish/vendor_completions.d/*.fish
 
 %changelog
+* Mon Dec 07 2026 github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> - 3.1.0-1
+- Update to 3.1.0
+
 * Sat Oct 24 2026 Caio Bruno <cbrunofb@gmail.com> - 2.2.17-1
 - Initial package
