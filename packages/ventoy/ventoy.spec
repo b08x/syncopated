@@ -8,7 +8,7 @@
 ExclusiveArch:  x86_64
 
 Name:           ventoy
-Version:        1.1.18
+Version:        1.1.19
 Release:        1%{?dist}
 Summary:        A new bootable USB solution
 
@@ -93,5 +93,8 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/ventoy.desktop
 %{_datadir}/icons/hicolor/512x512/apps/ventoy.png
 
 %changelog
+* Mon Dec 07 2026 github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> - 1.1.19-1
+- Update to 1.1.19
+
 * Fri Oct 16 2026 Caio Bruno <cbrunofb@gmail.com> - 1.1.18-1
 - Initial package
